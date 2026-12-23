@@ -1,0 +1,21 @@
+{
+  "name": "SoloKit Studio",
+  "short_name": "SoloKit",
+  "description": "Offline B2B Command Tools for Freelancers & Solo Consultants — Pay Once, Own Forever.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06090f",
+  "theme_color": "#06090f",
+  "icons": [
+    {
+      "src": "./assets/solokit-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./assets/solokit-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
